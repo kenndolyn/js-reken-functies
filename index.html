@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CD Collection</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+
+    <div class="text-center my-3">
+        <img src="logo1.png" class="img-fluid w-50 mb-3" alt="Logo">
+        <img src="text.png" class="img-fluid w-50 mb-4" alt="Titel">
+    </div>
+
+
+    <div class="container d-flex justify-content-center">
+        <div class="w-100" style="max-width: 900px;">
+
+
+            <div class="row g-2 justify-content-center mb-3">
+                <div class="col-auto">
+                    <input type="text" id="naamInput" class="form-control" placeholder="Name">
+                </div>
+                <div class="col-auto">
+                    <input type="text" id="artistInput" class="form-control" placeholder="Artist">
+                </div>
+                <div class="col-auto">
+                    <input type="number" id="ratingInput" class="form-control" placeholder="Rating">
+                </div>
+                <div class="col-auto">
+                    <button class="btn btn-dark" id="addBtn">Add CD</button>
+                </div>
+            </div>
+
+            <div class="row g-2 justify-content-center mb-4">
+                <div class="col-auto">
+                    <button class="btn btn-dark" id="sortNaamBtn">Sort by Name</button>
+                </div>
+                <div class="col-auto">
+                    <button class="btn btn-dark" id="sortRatingBtn">Sort by Highest Rating</button>
+                </div>
+                <div class="col-auto">
+                    <button class="btn btn-dark" id="sortRatingBtn2">Sort by Lowest Rating</button>
+                </div>
+            </div>
+
+            <div class="table-responsive bg-dark text-white rounded p-1">
+                <table class="table table-bordered text-white mb-0">
+                    <thead>
+                        <tr>
+                            <th>Naam</th>
+                            <th>Artist</th>
+                            <th>Rating</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cdTabel"></tbody>
+                </table>
+            </div>
+
+            <div class="row g-2 justify-content-center mt-5">
+                <div class="col-auto">
+                    <a href="/html/index.html" class="btn btn-dark">Ga Terug</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+<footer class="text-muted text-center py-3 fixed-bottom">
+    Evy Branchizio 2026
+</footer>
+
+
+    <script src="cd.js"></script>
+</body>
+
+</html>

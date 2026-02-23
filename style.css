@@ -1,0 +1,59 @@
+html {
+    background-color: rgb(163, 216, 223);
+    font-family: garamond;
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+
+#all {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+#content {
+    text-align: center;
+}
+
+#tabel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: rgb(0, 0, 0, 0.4);
+    border-radius: 8px;
+}
+
+.button,
+.editBtn,
+.deleteBtn {
+    background-color: rgb(0, 0, 0, 0.2);
+    border: none;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    padding: 6px 24px;
+    font-family: garamond;
+}
+
+input[type=text],
+input[type=number],
+select {
+    width: 20%;
+    padding: 12px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: garamond;
+}
