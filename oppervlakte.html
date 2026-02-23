@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>Oppervlakte</title>
+</head>
+
+<body class="bg-light">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-secondary mb-4">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#" style="font-size:20px;">Rekenen, simpel! ☺</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="/html/index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="/html/tafel.html">Tafel</a></li>
+          <li class="nav-item"><a class="nav-link active" href="/html/oppervlakte.html">Oppervlakte</a></li>
+          <li class="nav-item"><a class="nav-link" href="/html/nummer.html">Nummer Analyse</a></li>
+          <li class="nav-item"><a class="nav-link" href="/html/teller.html">Nummer Teller</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+
+        <h1 class="text-center mb-3">Oppervlakte van een driehoek</h1>
+        <p class="text-center mb-4">Vul de zijden a, b en c in:</p>
+
+        <form id="oppervlakteForm">
+          <div class="mb-3">
+            <label for="a" class="form-label">Zijde a:</label>
+            <input type="number" class="form-control" id="a" placeholder="A">
+          </div>
+
+          <div class="mb-3">
+            <label for="b" class="form-label">Zijde b:</label>
+            <input type="number" class="form-control" id="b" placeholder="B">
+          </div>
+
+          <div class="mb-3">
+            <label for="c" class="form-label">Zijde c:</label>
+            <input type="number" class="form-control" id="c" placeholder="C">
+          </div>
+
+          <div class="d-grid mb-3">
+            <button type="button" class="btn btn-success" onclick="berekenOppervlakte()">Bereken oppervlakte</button>
+          </div>
+        </form>
+
+        <div id="resultaat"></div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <script src="js/oppervlakte.js"></script>
+</body>
+
+</html>
